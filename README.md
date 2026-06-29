@@ -5,7 +5,7 @@
 </p>
 
 <div align="center">
-<a href="https://www.instagram.com/tohidkhan6332/"><img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=G0B1&center=true&width=910&height=100&lines=TERMUX+GUIDE+COMMAND;PROGRAM+By+Mr-Tohid" alt="Typing SVG" /></a>
+<a href="https://www.instagram.com/tohidkhan6332/"><img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=G0B1&center=true&width=910&height=100&lines=TERMUX+GUIDE+COMMAND;PROGRAM+By+mr.batman" alt="Typing SVG" /></a>
 
 <p align="center"><b>A beginners friendly, Automated phishing tool with 30+ templates.</b></p>
 
